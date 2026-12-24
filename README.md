@@ -8,7 +8,7 @@ Dataset: https://zenodo.org/records/15846963 (version 6). Follow the dataset cit
 
 ## Setup
 
-Use Python 3.11. Create and activate a virtual environment, then run:
+Use Python 3.11 to 3.13. Create and activate a virtual environment, then run:
 
 ```sh
 python -m pip install -e ".[test]"
