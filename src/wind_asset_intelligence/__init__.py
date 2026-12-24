@@ -1,0 +1,1 @@
+"""Wind Asset Intelligence package."""
